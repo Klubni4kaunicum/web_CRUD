@@ -1,0 +1,75 @@
+.blue-line {
+    background-color: #04217f;
+    color: white;
+    padding: 15px 20px;
+    width: 100vw !important;
+    }
+
+    .hover-primary:hover{color: #488cf1;}
+
+    .custom-appoint {
+      color: #04217f ;
+      background-color: white;
+      transition: all 0.8s ease;
+      font-weight: 500;
+      padding: 13px 18px;
+      cursor: pointer;
+    }
+
+    .custom-appoint:hover {
+      color: white;
+      background-color: #025feb;
+      border-color: #04217f;
+    }
+
+    .blue-text {
+      color: #04217f;
+    }
+
+    .orange-text {
+      color: #f58f00;
+    }
+    
+    .grey-text {
+      color: #424242;
+    }
+
+    .black-text {
+      color:#000000
+    }
+
+    .custom-more {
+      color: white;
+      background-color: #04217f;
+      font-weight: 500;
+      width: 200px;
+      height: 45px;
+      margin-top: 25px;
+      transition: all 0.5s ease;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .custom-more:hover {
+      color: white;
+      background-color: #025feb;
+    }
+
+    .custom-card {
+      transition: all 0.5s ease;
+    }
+
+    .custom-card:hover {
+      border: 5px inset #488cf1;
+    }
+
+    .custom-narrow {
+      font-weight: 500;
+      font-size: 50px;
+      transition: all 0.5s ease;
+      cursor: pointer;
+    }
+    
+    .custom-narrow:hover {
+      color: #025feb;
+    }

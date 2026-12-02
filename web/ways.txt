@@ -1,0 +1,7 @@
+main page
+http://localhost:7913/web/
+or 
+http://localhost:7913/web/index.php
+
+database
+http://localhost:7913/phpmyadmin/index.php?route=/database/structure&db=adopting_db
